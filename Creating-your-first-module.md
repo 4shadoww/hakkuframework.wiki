@@ -147,7 +147,7 @@ And list of variable's descriptions.
 	'description2',
 	]
 
-Run function will called when you run command "run".
+Run function will be called when you run command "run".
 
 	def run():
 		#run
