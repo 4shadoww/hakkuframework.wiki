@@ -130,3 +130,27 @@ This is basic info about module what you should change at beginning.
 	email = "creators@email.com"
 
 Congratulations! You have created you first µSploit module!
+
+Then we have ordered dictionary what holds variables and their values.
+
+	#list of variables
+	variables = OrderedDict((
+	('option1', 'none1'),
+	('option2', 'none2'),
+	))
+
+And list of variable's descriptions.
+
+	#description for variables
+	vdesc = [
+	'description1',
+	'description2',
+	]
+
+Run function will called when you run command "run".
+
+	def run():
+		#run
+		print(variables)
+
+So they were basics about µSploit module.
