@@ -154,3 +154,5 @@ Run function will be called when you run command "run".
 		print(variables)
 
 So they were basics about µSploit module.
+
+Next you should look at [module documentation](https://github.com/4shadoww/usploit/wiki/Module-documentation)
