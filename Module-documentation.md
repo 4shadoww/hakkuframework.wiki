@@ -30,7 +30,7 @@ This command is used to debug custom command functions when you will get "unknow
 
 usage:
 
-When you have loaded your module write "debug command's name" 
+When you have loaded your module write "debug function's name" 
 ***
 
 #### µSploit Framework features
