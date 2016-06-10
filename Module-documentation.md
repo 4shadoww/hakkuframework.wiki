@@ -193,3 +193,15 @@ When your module is ready then you should add it to "core/modules_database.py" l
 	('module', 'module description'),
 
 And when you run command "show modules" then you should see your module in the list.
+***
+##### init function
+init function will be executed if it exist.
+So init function can be used to initialize module.
+
+Example:
+
+    def init():
+        print('hello world')
+
+
+
