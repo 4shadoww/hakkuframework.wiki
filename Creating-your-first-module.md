@@ -62,7 +62,7 @@ Default module does look like this:
 	termial = None
 
 	#simple changelog
-	changelog = bcolors.YEL+"Version 1.0:\nrelease"+bcolors.END
+	changelog = "Version 1.0:\nrelease"
 
 	def run():
 		#run
@@ -105,7 +105,7 @@ You will not need everything what this module does have now. So basic module sho
 	'description2',
 	]
 	#simple changelog
-        changelog = bcolors.YEL+"Version 1.0:\nrelease"+bcolors.END
+        changelog = "Version 1.0:\nrelease"
 
 	def run():
 		#run
