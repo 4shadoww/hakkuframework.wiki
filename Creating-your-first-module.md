@@ -147,6 +147,11 @@ And list of variable's descriptions.
 	'description2',
 	]
 
+And in this part we have simple change log.
+
+        #simple changelog
+        changelog = "Version 1.0:\nrelease"
+
 Run function will be called when you run command "run".
 
 	def run():
