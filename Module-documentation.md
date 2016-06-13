@@ -70,7 +70,7 @@ Here is table of colors:
 	OKBLUE		=	blue
 	OKGREEN		=	green
 	CYAN		=	cyan
-	YEL		=	yellow
+	YEL    		=	yellow
 	WARNING 	=	red
 	END 		=	white
 	BOLD 		=	bold text
