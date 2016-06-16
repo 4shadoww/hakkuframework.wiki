@@ -202,7 +202,7 @@ Example:
 
     def init():
         print('hello world')
-
+***
 ##### PrettyTable
 µSploit Framework does include PrettyTable and that can be imported from core.
 
