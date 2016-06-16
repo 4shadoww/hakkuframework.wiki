@@ -203,5 +203,12 @@ Example:
     def init():
         print('hello world')
 
+##### PrettyTable
+µSploit Framework does include PrettyTable and that can be imported from core.
+
+    from core import PrettyTable
+
+For more documentation about PrettyTable [here](https://code.google.com/archive/p/prettytable/).
+
 
 
