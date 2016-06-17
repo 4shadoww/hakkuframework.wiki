@@ -209,6 +209,20 @@ Example:
     from core import PrettyTable
 
 For more documentation about PrettyTable [here](https://code.google.com/archive/p/prettytable/).
+***
+##### Error messages
+If you need to print error messages with red color you can do it with errormessage module.
+
+    from core.errormessage import printerror
+
+Usage:
+
+    printerror('something went wrong')
+
+Output will be like this:
+
+    error: something went wrong
+
 
 
 
