@@ -210,10 +210,10 @@ Example:
 
 For more documentation about PrettyTable [here](https://code.google.com/archive/p/prettytable/).
 ***
-##### Error messages
-If you need to print error messages with red color you can do it with errormessage module.
+##### Error and success messages
+If you need to print error messages with red color you can do it with messages module.
 
-    from core.errormessage import printerror
+    from core.messages import *
 
 Usage:
 
@@ -222,6 +222,14 @@ Usage:
 Output will be like this:
 
     error: something went wrong
+
+And if you need to print success message with green color do it like this:
+
+    printsuccess('scan completed')
+
+Output will be like this:
+
+    [*] scan completed
 
 
 
