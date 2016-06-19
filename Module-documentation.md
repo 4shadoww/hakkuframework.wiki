@@ -231,6 +231,11 @@ Output will be like this:
 
     [*] scan completed
 
+You can also add one new line before message.
+
+    printsuccess('\nscan completed')
+    printerror('\nsomething went wrong')
+
 
 
 
