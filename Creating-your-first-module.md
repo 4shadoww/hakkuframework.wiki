@@ -131,7 +131,7 @@ This is basic info about the module that you should change at beginning.
 	# Email
 	email = "creators@email.com"
 
-Congratulations! You have created you first µSploit module!
+Congratulations! You have created your first µSploit module!
 
 Then we have ordered dictionary what holds variables and their values.
 
