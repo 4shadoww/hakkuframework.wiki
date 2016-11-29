@@ -16,21 +16,14 @@ This command reloads your module so you do not have to restart µSploit.
 
 usage:
 
-When you have loaded your module you can just write "reload" and hit enter, but when you do not have any modules loaded write "reload module's name".
+When you do have loaded your module you can just write "reload" and hit enter, but when you do not have any modules loaded write "reload module's name".
 ***
 ##### check module
 Checks does basic variables and functions exist on your module.
 
 usage:
 
-When you do not have any modules loaded write "check module module's name"
-***
-##### debug
-This command is used to debug custom command functions when you will get "unknown command" error even when your custom command does exist. So debug command will print traceback.
-
-usage:
-
-When you have loaded your module write "debug function's name" 
+When you do not have any modules loaded write "check module (module's name)"
 ***
 
 #### µSploit Framework features
@@ -39,11 +32,11 @@ When you have loaded your module write "debug function's name"
 ##### Text colors
 You can print texts with colors. 
 
-You does have to import bcolors module like this:
+You does have to import colors module like this:
 
-	from core import bcolors
+	from core import colors
 
-bcolors is imported by default when you create new module.
+colors is imported by default when you create new module.
 
 Here is example how you print colors.
 So this doesn't have colors.
@@ -52,31 +45,31 @@ So this doesn't have colors.
 
 Here is example how you print "hello world" with color blue.
 
-	print(bcolors.OKBLUE+"hello world"+bcolors.END)
+	print(colors.blue+"hello world"+colors.end)
 
 In this part we will print blue color:
 
-	bcolors.OKBLUE
+	colors.blue
 
-And here we will tell color ends here:
+And here color ends:
 
-	bcolors.END
+	colors.end
 
 It is very important to end color.
 
 Here is table of colors:
 
-	HEADER		=	purple
-	OKBLUE		=	blue
-	OKGREEN		=	green
-	CYAN		=	cyan
-	YEL    		=	yellow
-	WARNING 	=	red
-	END 		=	white
-	BOLD 		=	bold text
-	UNDERLINE	=	under line
+	purple
+	blue
+	green
+	cyan
+	yellow
+	red
+	end (white)
+	bold (bold text)
+	uline (underline)
 
-If some color is not listed in the bcolors module what you need feel free to add it.
+If some color is not listed in the colors module what you need. Feel free to add it.
 ***
 ##### Custom commands
 
@@ -130,7 +123,7 @@ If your module needs root permissions then you should add this variable:
 Then if µSploit doesn't have root permissions user will be alerted.
 ***
 ##### Set variable automatically function
-µSploit does have core module called "setvar" at core folder, and setvar module does have function that changes modules variables.
+µSploit does have core module called "setvar" at core folder, and setvar module does have function that changes module's variables.
 That function is called "setvar".
 setvar module is not imported by default so you have to do it:
 
@@ -139,17 +132,6 @@ setvar module is not imported by default so you have to do it:
 And here is example how you must call this function:
 
 	setvar('variable', 'value')
-***
-##### Alert sound(beep)
-First import alert module like this:
-
-	from core.alert import alert
-
-Then you can call this function.
-
-	alert('message')
-
-When you call this µSploit will start making beep sound, and will loop it until user ends it.
 ***
 ##### get path
 You do have to import this:
@@ -174,7 +156,7 @@ Example usage:
 extrenal tools
 extrenal tools should be placed to "core/tools"
 
-python librarys
+python libraries
 python libs should be placed to "core/libs"
 
 config files
@@ -189,7 +171,7 @@ Scapy can be imported like this.
 ##### Modules database
 When your module is ready then you should add it to "core/modules_database.py" like this to right category:
 
-	#modules name  modules description
+	#module's name  module's description
 	('module', 'module description'),
 
 And when you run command "show modules" then you should see your module in the list.
@@ -229,7 +211,7 @@ And if you need to print success message with green color do it like this:
 
 Output will be like this:
 
-    [*] scan completed
+    scan completed
 
 You can also add one new line before message.
 
