@@ -57,7 +57,7 @@ And here color ends:
 
 It is very important to end color.
 
-Here is table of colors:
+Here is list of colors:
 
 	purple
 	blue
