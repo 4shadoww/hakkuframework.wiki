@@ -134,16 +134,17 @@ And here is example how you must call this function:
 	setvar('variable', 'value')
 ***
 ##### get path
+
 You do have to import this:
 
 	from core import getpath
 
-This function is used to get tools path.
+This function is used to get tools absolute path.
 
 	getpath.tools()
 
 
-This function is used to get conf path.
+This function is used to get conf absolute path.
 
 	getpath.conf()
 	
