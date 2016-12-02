@@ -32,7 +32,7 @@ When you do not have any modules loaded write "check module (module's name)"
 ##### Text colors
 You can print texts with colors. 
 
-You does have to import colors module like this:
+You do have to import colors module like this:
 
 	from core import colors
 
