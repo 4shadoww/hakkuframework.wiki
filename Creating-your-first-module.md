@@ -11,7 +11,6 @@
 Default module does look like this:
 
         #        Copyright (C) 2015 Noa-Emil Nissinen (4shadoww)
-	import sys
 	from core import colors
 	from collections import OrderedDict
 
@@ -76,7 +75,6 @@ Default module does look like this:
 You will not need everything what this module does right have now. So basic module should look like this:
 
         #        Copyright (C) 2015 Noa-Emil Nissinen (4shadoww)
-	import sys
 	from core import colors
 	from collections import OrderedDict
 
