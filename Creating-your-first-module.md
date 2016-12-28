@@ -1,163 +1,123 @@
 ##### Step by step guide to create new module
-* open µSploit
+* open Hakku
 * write command "new module (module's name)"
 * if everything goes fine, and module doesn't exist already you should get this message "module (module's name).py created to modules folder, done"
-* now you can find your module from modules folder, and start editing it
-
-     note: you have to restart µSploit to use module
+* now you can load up your module, and start editing it
 
 ##### Editing module
 
-Default module does look like this:
+After opening your module in text editor it should look like this:
 
         #        Copyright (C) 2015 Noa-Emil Nissinen (4shadoww)
-	from core import colors
+
+	from core.messages import *
 	from collections import OrderedDict
 
-	# Info about module
-	# Module's name (must be same as file name)
-	#name = "module_name"
-	# Module version
-	version = "1.0"
-	# Description
-	desc = "modules_description"
-	# Creator's github
-	github = "mygithub"
-	# Creator's name
-	createdby = "creators_name"
-	# Email
-	email = "creators@email.com"
-	# Alert user if root permissions not available (remove variable below if root permissions not needed)
-	needroot = 1
+	conf = {
+		"name": "module_name", # Module's name (should be same as file name)
+		"version": "1.0", # Module version
+		"shortdesc": "none", # Short description
+		"github": "none", # Author's github
+		"author": "none", # Author
+		"email": "none", # Email
+		"initdate": "none", # Initial date
+		"lastmod": "none", # Last modification
+		"apisupport": False, # Api support
+		"needroot": 1, # Alert user if root permissions not available (remove variable below if root permissions not needed)
+		"dependencies": [None] # Remove this if your module doesn't have any dependencies
+	}
 
 	# List of the variables
 	variables = OrderedDict((
-	('option1', 'none1'),
-	('option2', 'none2'),
-	))
-
-	# Description for the variables
-	vdesc = [
-	'description1',
-	'description2',
-	]
-
-	# Help for custom commands (remove if you will not use custom commands)
-	mhelp = OrderedDict((
-	('example', 'help'),
+		("option1", ["none1", "description1"]),
+		("option2", ["none2", "description2"]),
 	))
 
 	# Additional help notes
 	help_notes = "help notes"
 
 	# Additional notes to options
-	option_notes = 'option note'
+	option_notes = "option note"
 
 	# Custom commands (remove this if you will not use custom commands)
-	customcommands = (
-	'example'
-	)
-
-	# Used with custom commands (remove this if are not using custom commands)
-	termial = None
+	customcommands = {
+		"example": "example command"
+	}
 
 	# Simple changelog
 	changelog = "Version 1.0:\nrelease"
 
+	# Run function
 	def run():
-	    # Run
-	    print(variables)
+		print(variables)
+		printInfo("you have successfully created module")
 
 	# Just example of custom command "example" (remove this function below)
-	def example():
-	    print(terminal)
+	def example(args):
+		print(args)
 
-You will not need everything what this module does right have now. So basic module should look like this:
+Next you should remove everything what your module doesn't need. For example this module doesn't need root permissions, dependencies, additional notes, custom commands.
 
-        #        Copyright (C) 2015 Noa-Emil Nissinen (4shadoww)
-	from core import colors
+	#        Copyright (C) 2015 Noa-Emil Nissinen (4shadoww)
+
+	from core.messages import *
 	from collections import OrderedDict
 
-	# Info about module
-	# Module's name (must be same as file name)
-	#name = "module_name"
-	# Module version
-	version = "1.0"
-	# Description
-	desc = "modules_description"
-	# Creator's github
-	github = "mygithub"
-	# Creator's name
-	createdby = "creators_name"
-	# Email
-	email = "creators@email.com"
+	conf = {
+		"name": "module_name", # Module's name (should be same as file name)
+		"version": "1.0", # Module version
+		"shortdesc": "none", # Short description
+		"github": "none", # Author's github
+		"author": "none", # Author
+		"email": "none", # Email
+		"initdate": "none", # Initial date
+		"lastmod": "none", # Last modification
+		"apisupport": False, # Api support
+	}
 
 	# List of the variables
 	variables = OrderedDict((
-	('option1', 'none1'),
-	('option2', 'none2'),
+		("option1", ["none1", "description1"]),
+		("option2", ["none2", "description2"]),
 	))
-
-	# Description for the variables
-	vdesc = [
-	'description1',
-	'description2',
-	]
 
 	# Simple changelog
 	changelog = "Version 1.0:\nrelease"
 
+	# Run function
 	def run():
-	    # Run
-	    print(variables)
+		print(variables)
+		printInfo("you have successfully created module")
 
-And of course you can remove comments if you want.
+Then you should write down details to conf dictionary:
+   
+	 conf = {
+		"name": "module_name", # Module's name (should be same as file name)
+		"version": "1.0", # Module version
+		"shortdesc": "none", # Short description
+		"github": "none", # Author's github
+		"author": "none", # Author
+		"email": "none", # Email
+		"initdate": "none", # Initial date
+		"lastmod": "none", # Last modification
+		"apisupport": False, # Api support
+	 }
 
-This is basic info about the module that you should change at beginning.
+And set up variables aka options:
 
-	# Info about module
-	# Module's name (must be same as file name)
-	#name = "module_name"
-	# Module version
-	version = "1.0"
-	# Description
-	desc = "modules_description"
-	# Creator's github
-	github = "mygithub"
-	# Creator's name
-	createdby = "creators_name"
-	# Email
-	email = "creators@email.com"
-
-Congratulations! You have created your first µSploit module!
-
-Then we have ordered dictionary what holds variables and their values.
-
-        # List of the variables
+	# List of the variables
 	variables = OrderedDict((
-	('option1', 'none1'),
-	('option2', 'none2'),
+		("option1", ["none1", "description1"]),
+		("option2", ["none2", "description2"]),
 	))
 
-And list of variable's descriptions.
+Then you're ready to start writing your module.
 
-	# Description for the variables
-	vdesc = [
-	'description1',
-	'description2',
-	]
+**Note** don't use **print()** to print some messages. Use Hakku's built in function to do that. More info at [module documentation](https://github.com/4shadoww/hakkuproject/wiki/Module-documentation).
 
-And in this part we have simple change log.
+**Tips:**
+* **reload** command can be used to reimport module so you don't have restart whole framework every time when you make change to code.
 
-	# Simple changelog
-	changelog = "Version 1.0:\nrelease"
+* If you do want to add your module to database, that can be done by running command **redb** while module is loaded up. So you don't have to add it manually to the xml.
 
-Lastly here is run function that will be called when you run command "run".
-
-	def run():
-	    # Run
-	    print(variables)
-
-So they were basics about µSploit module.
-
-Next you should look at [module documentation](https://github.com/4shadoww/usploit/wiki/Module-documentation).
+Next you should look at [module documentation](https://github.com/4shadoww/hakkuproject/wiki/Module-documentation).
