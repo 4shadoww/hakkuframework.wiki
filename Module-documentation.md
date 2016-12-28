@@ -1,4 +1,4 @@
-On this page will be documentation about µSploit framework features what can be used on your modules.
+On this page will be documentation about Hakku framework features what can be used on your modules.
 
 #### Basic commands
 
@@ -9,14 +9,14 @@ This command creates new module
 
 usage:
 
-When you do not have any modules loaded write "new module module's name"
+When you do not have any modules loaded write "new module (module's name)"
 ***
 ##### reload
-This command reloads your module so you do not have to restart µSploit.
+This command reloads your module so you do not have to restart whole framework.
 
 usage:
 
-When you do have loaded your module you can just write "reload" and hit enter, but when you do not have any modules loaded write "reload module's name".
+When you do have loaded your module you can just write "reload" and hit enter, but when you do not have any modules loaded write "reload (module's name)".
 ***
 ##### check module
 Checks does basic variables and functions exist on your module.
@@ -25,9 +25,35 @@ usage:
 
 When you do not have any modules loaded write "check module (module's name)"
 ***
+##### redb
+Add module to database.
 
-#### µSploit Framework features
+usage:
+When module is loaded run command "redb"
+***
 
+#### Hakku Framework features
+
+##### Messages
+In Hakku Framework you shouldn't use **print()** to print messages like "starting attack", "error: file not found", "please wait...", etc. For **uniform** interface you should use Hakku's built in functions to do that. These functions are import by default when you create new module.
+
+List of functions:
+* printInfo() -> used to print "neutral messages"
+* printWarning() -> used to print warnings
+* printError() -> used to print errors
+* printSuccess() -> used to print success
+
+These functions does have optional arguments **start** and **end**.
+
+**start** argument holds information what will be printed after whole message by default nothing will be printed before message.
+
+**end** argument holds information what will be printed before message by default new line will be printed.
+
+And if you don't remember how optional arguments works in python here is little example:
+
+    printInfo("hello", start="\n", end="")
+
+***
 
 ##### Text colors
 You can print texts with colors. 
@@ -35,8 +61,6 @@ You can print texts with colors.
 You do have to import colors module like this:
 
 	from core import colors
-
-colors is imported by default when you create new module.
 
 Here is example how you print colors.
 So this doesn't have colors.
@@ -65,7 +89,7 @@ Here is list of colors:
 	cyan
 	yellow
 	red
-	end (white)
+	end
 	bold (bold text)
 	uline (underline)
 
@@ -73,38 +97,19 @@ If some color is not listed in the colors module what you need. Feel free to add
 ***
 ##### Custom commands
 
-When you create new module it will have these variables:
+When you create new module it will have this variable:
 
-	customcommands = (
-	'example'
-	)
-	
-	mhelp = OrderedDict((
-	('example', 'help'),
-	))
+	customcommands = {
+		"example": "example command"
+	}
 
-	terminal = None
+Basically this variable holds description for "example" command and it triggers "example" command.
 
-And these variables are needed for custom commands.
+Your custom command function should always have this variable for arguments:
 
-This variable triggers "example" function.
-So when you write to terminal "example" then function "example" will be called.
+    def example(args):
 
-	customcommands = (
-	'example'
-	)
-
-This variables information will be printed to help list when you run command "help".
-
-        mhelp = OrderedDict((
-	('example', 'just example'),
-	))
-
-This variable will hold information about what you have written to terminal.
-
-	terminal = None
-
-For example if i will now run our custom command "example run" then terminal's value is "example run", and function "example" will be called.
+If you don't have it then error will be raised. And if its name is not "args" then it will not pass test.
 ***
 
 ##### Hello message
@@ -120,61 +125,65 @@ If your module needs root permissions then you should add this variable:
 
 	needroot = 1
 
-Then if µSploit doesn't have root permissions user will be alerted.
+Then if Hakku doesn't have root permissions user will be alerted.
 ***
 ##### Set variable automatically function
-µSploit does have core module called "setvar" at core folder, and setvar module does have function that changes module's variables.
+Hakku does have core module called "setvar" at core folder, and setvar module does have function that changes module's variables.
 That function is called "setvar".
 setvar module is not imported by default so you have to do it:
 
-	from core.setvar import setvar
+	from core.setvar import *
 
 And here is example how you must call this function:
 
-	setvar('variable', 'value')
+	setvar('variable', 'value', variables)
 ***
 ##### get path
 
+This is very important module. Every time when you mess with Hakku Framework's path then you should use this module.
 You do have to import this:
 
 	from core import getpath
 
-This function is used to get tools absolute path.
+These functions returns always absolute path
+Here is list of functions:
+* main() (hakku framework's path)
+* main_module() (__main__ module path)
+* modules()
+* core()
+* lib()
+* tools()
+* conf()
+* tmp()
+* scripts()
+* db()
 
-	getpath.tools()
-
-
-This function is used to get conf absolute path.
-
-	getpath.conf()
-	
 Example usage:
 	
 	from core import getpath	
 
 	print(getpath.tools())
 ***
-extrenal tools
-extrenal tools should be placed to "core/tools"
+external tools to "core/tools"
 
-python libraries
-python libs should be placed to "core/libs"
+python libraries to "core/lib"
 
-config files
-config files should be placed to "core/conf"
+config files to "core/conf"
+
+databases to "core/db"
+
+temporary files to "core/tmp"
+
 ***
 ##### Scapy
-µSploit does include scapy so you don't have to install it.
+Hakku does include scapy so you don't have to install it.
 Scapy can be imported like this.
 
 	from scapy.all import *
 ***
 ##### Modules database
-When your module is ready then you should add it to "core/modules_database.py" like this to right category:
-
-	#module's name  module's description
-	('module', 'module description'),
-
+When your module is ready then you should add it to "core/module_database.xml" like this to right category
+Hakku does have **redb** command that makes it automatically.
 And when you run command "show modules" then you should see your module in the list.
 ***
 ##### init function
@@ -187,38 +196,12 @@ Example:
         print('hello world')
 ***
 ##### PrettyTable
-µSploit Framework does include PrettyTable and that can be imported from core.
+Hakku Framework does include PrettyTable and that can be imported from core.
 
-    from core import PrettyTable
+    import PrettyTable
 
 For more documentation about PrettyTable [here](https://code.google.com/archive/p/prettytable/).
 ***
-##### Error and success messages
-If you need to print error messages with red color you can do it with messages module.
-
-    from core.messages import *
-
-Usage:
-
-    printerror('something went wrong')
-
-Output will be like this:
-
-    error: something went wrong
-
-And if you need to print success message with green color do it like this:
-
-    printsuccess('scan completed')
-
-Output will be like this:
-
-    scan completed
-
-You can also add one new line before message.
-
-    printsuccess('\nscan completed')
-    printerror('\nsomething went wrong')
-
 
 
 
