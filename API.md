@@ -13,19 +13,19 @@ When you create hakku object you must give argument True or False. And that mean
 
 #### API reference
 
-* loadModule(module) (load module)
-* unloadModule(module) (unload module)
-* setVariable(variable, value) (change option's value)
-* runModule() (run module)
-* customCommand(customcommand) (run module's custom command)
-* runCommand(command) (run any command)
+* **loadModule(module)** (load module)
+* **unloadModule(module)** (unload module)
+* **setVariable(variable, value)** (change option's value)
+* **runModule() (run module)**
+* **customCommand(customcommand)** (run module's custom command)
+* **runCommand(command)** (run any command)
 
 #### Exceptions
 
 Here is list exceptions that API will raise if something goes wrong.
-* ModuleNotFound (module not found)
-* VariableError (module's variable not found)
-* ApiNotSupported (will be raised when you load module that doesn't support API)
+* **ModuleNotFound** (module not found)
+* **VariableError** (module's variable not found)
+* **ApiNotSupported** (will be raised when you load module that doesn't support API)
 
 When API faces some unexpected error then it will print exception's traceback. That may be changed in next release.
 
