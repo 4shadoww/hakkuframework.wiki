@@ -175,12 +175,6 @@ databases to "core/db"
 temporary files to "core/tmp"
 
 ***
-##### Scapy
-Hakku does include scapy so you don't have to install it.
-Scapy can be imported like this.
-
-	from scapy.all import *
-***
 ##### Modules database
 When your module is ready then you should add it to "core/module_database.xml" like this to right category
 Hakku does have **redb** command that makes it automatically.
@@ -194,13 +188,6 @@ Example:
 
     def init():
         print('hello world')
-***
-##### PrettyTable
-Hakku Framework does include PrettyTable and that can be imported from core.
-
-    import PrettyTable
-
-For more documentation about PrettyTable [here](https://code.google.com/archive/p/prettytable/).
 ***
 
 
