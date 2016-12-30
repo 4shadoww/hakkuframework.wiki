@@ -27,7 +27,7 @@ Here is list exceptions that API will raise if something goes wrong.
 * **VariableError** (module's variable not found)
 * **ApiNotSupported** (will be raised when you load module that doesn't support API)
 
-When API faces some unexpected error then it will print exception's traceback. That may be changed in next release.
+When API faces some unexpected error then it will print exception's traceback. That will be changed in next release.
 
 #### Modules
 Module returns some kind of information. When it faces error it will return string that includes "[err]" in it.
