@@ -1,4 +1,4 @@
-Hakku Framework does have simple python API, that can be used to run commands. Module must support API if you want some data back from module when you execute it. Note that API is on very early stages and it may be unstable, and lot of changes can be done.
+Hakku Framework does have simple python API, that can be used to run commands. Module must support API if you want some data back from module when you execute it. Note: API highly experimental, and lot of changes can be done.
 
 Here is example how you can use API:
 
