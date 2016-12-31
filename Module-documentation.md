@@ -45,69 +45,73 @@ List of functions:
 
 These functions does have optional arguments **start** and **end**.
 
-**start** argument holds information what will be printed after whole message by default nothing will be printed before message.
-
-**end** argument holds information what will be printed before message by default new line will be printed.
+* **start** argument holds information what will be printed after whole message by default nothing will be printed before message.
+* **end** argument holds information what will be printed before message by default new line will be printed.
 
 And if you don't remember how optional arguments works in python here is little example:
-
-    printInfo("hello", start="\n", end="")
-
+```python
+printInfo("hello", start="\n", end="")
+```
 ***
 
 #### Text colors
 You can print texts with colors. 
 
 You do have to import colors module like this:
-
-	from core import colors
+```python
+from core import colors
+```
 
 Here is example how you print colors.
 So this doesn't have colors.
-
-	print("hello world")
+```python
+print("hello world")
+```
 
 Here is example how you print "hello world" with color blue.
-
-	print(colors.blue+"hello world"+colors.end)
+```python
+print(colors.blue+"hello world"+colors.end)
+```
 
 In this part we will print blue color:
-
-	colors.blue
-
+```python
+colors.blue
+```
 And here color ends:
-
-	colors.end
-
+```python
+colors.end
+```
 It is very important to end color.
 
 Here is list of colors:
-
-	purple
-	blue
-	green
-	cyan
-	yellow
-	red
-	end
-	bold (bold text)
-	uline (underline)
+```python
+purple
+blue
+green
+cyan
+yellow
+red
+end
+bold (bold text)
+uline (underline)
+```
 
 If some color is not listed in the colors module what you need. Feel free to add it.
 ***
 #### Custom commands
 
 When you create new module it will have this variable:
-
-	customcommands = {
-		"example": "example command"
-	}
-
+```python
+customcommands = {
+	"example": "example command"
+}
+```
 Basically this variable holds description for "example" command and it triggers "example" command.
 
 Your custom command function should always have this variable for arguments:
-
-    def example(args):
+```python
+def example(args):
+```
 
 If you don't have it then error will be raised. And if its name is not "args" then it will not pass test.
 ***
@@ -116,34 +120,37 @@ If you don't have it then error will be raised. And if its name is not "args" th
 If you want to print some message when module loads you can do it using "message" variable.
 
 Just add this variable:
-
-	message = "hello world"
+```python
+message = "hello world"
+```
 ***
 #### Needroot warning
 
 If your module needs root permissions then you should add this variable:
-
-	needroot = 1
-
+```python
+needroot = 1
+```
 Then if Hakku doesn't have root permissions user will be alerted.
 ***
 #### Set variable automatically function
 Hakku does have core module called "setvar" at core folder, and setvar module does have function that changes module's variables.
 That function is called "setvar".
 setvar module is not imported by default so you have to do it:
-
-	from core.setvar import *
-
+```python
+from core.setvar import *
+```
 And here is example how you must call this function:
-
-	setvar('variable', 'value', variables)
+```python
+setvar('variable', 'value', variables)
+```
 ***
 #### get path
 
 This is very important module. Every time when you mess with Hakku Framework's path then you should use this module.
 You do have to import this:
-
-	from core import getpath
+```python
+from core import getpath
+```
 
 These functions returns always absolute path
 Here is list of functions:
@@ -159,10 +166,11 @@ Here is list of functions:
 * **db()**
 
 Example usage:
-	
-	from core import getpath	
+```python	
+from core import getpath	
 
-	print(getpath.tools())
+print(getpath.tools())
+```
 
 external tools to "core/tools"
 
@@ -185,9 +193,10 @@ init function will be executed if it exist.
 So init function can be used to initialize module.
 
 Example:
-
-    def init():
-        print('hello world')
+```python
+def init():
+    print('hello world')
+```
 ***
 
 
