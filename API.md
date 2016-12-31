@@ -1,13 +1,14 @@
 Hakku Framework does have simple python API, that can be used to run commands. Module must support API if you want some data back from module when you execute it. Note: API is highly experimental, and lot of changes can be done.
 
 Here is example how you can use API:
+```python
+from hakku import api # Import api
 
-    from hakku import api # Import api
-
-    hakku = api.Hakkuapi(False) # Create hakku object
-    hakku.loadModule("zip_cracker") # Load modulke zip_cracker
-    hakku.setVariable("file", "hakku/core/tmp/test.zip") # Set target zip file
-    print(hakku.runModule()) # Print results
+hakku = api.Hakkuapi(False) # Create hakku object
+hakku.loadModule("zip_cracker") # Load modulke zip_cracker
+hakku.setVariable("file", "hakku/core/tmp/test.zip") # Set target zip file
+print(hakku.runModule()) # Print results
+```
 
 When you create hakku object you must give argument True or False. And that means do you allow the framework to print anything. When you use API to scripts you may want to set it True, and when you use the API to communicate your program with Hakku you may want to set it False.
 
