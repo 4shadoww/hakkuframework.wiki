@@ -120,4 +120,6 @@ Then you're ready to start writing your module.
 
 * If you do want to add your module to database, that can be done by running command **redb** while module is loaded up. So you don't have to add it manually to the xml.
 
+* File paths should **always** be absolute, or if you want to use relative path then you should use absolute paths to create it.
+
 Next you should look at [module documentation](https://github.com/4shadoww/hakkuproject/wiki/Module-documentation).
