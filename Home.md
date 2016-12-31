@@ -17,4 +17,7 @@ Here is command to uninstall it manually: **sudo rm -rf /usr/share/hakkuframewor
 ### Updating
 **WARNING:** use updating feature carefully if you have made any changes to source code because **every** file will be **overwrited**!
 
-Updating Hakku can be done simple running command "update". 
+Updating Hakku can be done simply by running command "update".
+
+### Videos
+Hakku Framework dns spoof demonstration [on Youtube](https://www.youtube.com/watch?v=1R0slN0vVHU), [on Vimeo](https://vimeo.com/197610469).
