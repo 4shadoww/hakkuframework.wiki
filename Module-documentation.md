@@ -38,10 +38,10 @@ When module is loaded run command "redb"
 In Hakku Framework you shouldn't use **print()** to print messages like "starting attack", "error: file not found", "please wait...", etc. For **uniform** interface you should use Hakku's built in functions to do that. These functions are import by default when you create new module.
 
 List of functions:
-* printInfo() -> used to print "neutral messages"
-* printWarning() -> used to print warnings
-* printError() -> used to print errors
-* printSuccess() -> used to print success
+* **printInfo()** -> used to print "neutral messages"
+* **printWarning()** -> used to print warnings
+* **printError()** -> used to print errors
+* **printSuccess()** -> used to print success
 
 These functions does have optional arguments **start** and **end**.
 
@@ -147,16 +147,16 @@ You do have to import this:
 
 These functions returns always absolute path
 Here is list of functions:
-* main() (hakku framework's path)
-* main_module() (__main__ module path)
-* modules()
-* core()
-* lib()
-* tools()
-* conf()
-* tmp()
-* scripts()
-* db()
+* **main()** (hakku framework's path)
+* **main_module()** (__main__ module path)
+* **modules()**
+* **core()**
+* **lib()**
+* **tools()**
+* **conf()
+* **tmp()**
+* **scripts()**
+* **db()**
 
 Example usage:
 	
