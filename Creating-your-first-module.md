@@ -7,110 +7,113 @@
 ##### Editing module
 
 After opening your module in text editor it should look like this:
+```python
+#        Copyright (C) 2015 Noa-Emil Nissinen (4shadoww)
 
-        #        Copyright (C) 2015 Noa-Emil Nissinen (4shadoww)
+from core.messages import *
+from collections import OrderedDict
 
-	from core.messages import *
-	from collections import OrderedDict
 
-	conf = {
-		"name": "module_name", # Module's name (should be same as file name)
-		"version": "1.0", # Module version
-		"shortdesc": "none", # Short description
-		"github": "none", # Author's github
-		"author": "none", # Author
-		"email": "none", # Email
-		"initdate": "none", # Initial date
-		"lastmod": "none", # Last modification
-		"apisupport": False, # Api support
-		"needroot": 1, # Alert user if root permissions not available (remove variable below if root permissions not needed)
-		"dependencies": [None] # Remove this if your module doesn't have any dependencies
-	}
+conf = {
+	"name": "module_name", # Module's name (should be same as file name)
+	"version": "1.0", # Module version
+	"shortdesc": "none", # Short description
+	"github": "none", # Author's github
+	"author": "none", # Author
+	"email": "none", # Email
+	"initdate": "none", # Initial date
+	"lastmod": "none", # Last modification
+	"apisupport": False, # Api support
+	"needroot": 1, # Alert user if root permissions not available (remove variable below if root permissions not needed)
+	"dependencies": [None] # Remove this if your module doesn't have any dependencies
+}
 
-	# List of the variables
-	variables = OrderedDict((
-		("option1", ["none1", "description1"]),
-		("option2", ["none2", "description2"]),
-	))
+# List of the variables
+variables = OrderedDict((
+	("option1", ["none1", "description1"]),
+	("option2", ["none2", "description2"]),
+))
 
-	# Additional help notes
-	help_notes = "help notes"
+# Additional help notes
+help_notes = "help notes"
 
-	# Additional notes to options
-	option_notes = "option note"
+# Additional notes to options
+option_notes = "option note"
 
-	# Custom commands (remove this if you will not use custom commands)
-	customcommands = {
-		"example": "example command"
-	}
+# Custom commands (remove this if you will not use custom commands)
+customcommands = {
+	"example": "example command"
+}
 
-	# Simple changelog
-	changelog = "Version 1.0:\nrelease"
+# Simple changelog
+changelog = "Version 1.0:\nrelease"
 
-	# Run function
-	def run():
-		print(variables)
-		printInfo("you have successfully created module")
+# Run function
+def run():
+	print(variables)
+	printInfo("you have successfully created module")
 
-	# Just example of custom command "example" (remove this function below)
-	def example(args):
-		print(args)
+# Just example of custom command "example" (remove this function below)
+def example(args):
+	print(args)
+```
 
 Next you should remove everything what your module doesn't need. For example this module doesn't need root permissions, dependencies, additional notes, custom commands.
+```python
+#        Copyright (C) 2015 Noa-Emil Nissinen (4shadoww)
 
-	#        Copyright (C) 2015 Noa-Emil Nissinen (4shadoww)
+from core.messages import *
+from collections import OrderedDict
 
-	from core.messages import *
-	from collections import OrderedDict
+conf = {
+	"name": "module_name", # Module's name (should be same as file name)
+	"version": "1.0", # Module version
+	"shortdesc": "none", # Short description
+	"github": "none", # Author's github
+	"author": "none", # Author
+	"email": "none", # Email
+	"initdate": "none", # Initial date
+	"lastmod": "none", # Last modification
+	"apisupport": False, # Api support
+}
 
-	conf = {
-		"name": "module_name", # Module's name (should be same as file name)
-		"version": "1.0", # Module version
-		"shortdesc": "none", # Short description
-		"github": "none", # Author's github
-		"author": "none", # Author
-		"email": "none", # Email
-		"initdate": "none", # Initial date
-		"lastmod": "none", # Last modification
-		"apisupport": False, # Api support
-	}
+# List of the variables
+variables = OrderedDict((
+	("option1", ["none1", "description1"]),
+	("option2", ["none2", "description2"]),
+))
 
-	# List of the variables
-	variables = OrderedDict((
-		("option1", ["none1", "description1"]),
-		("option2", ["none2", "description2"]),
-	))
+# Simple changelog
+changelog = "Version 1.0:\nrelease"
 
-	# Simple changelog
-	changelog = "Version 1.0:\nrelease"
-
-	# Run function
-	def run():
-		print(variables)
-		printInfo("you have successfully created module")
+# Run function
+def run():
+	print(variables)
+	printInfo("you have successfully created module")
+```
 
 Then you should write down details to conf dictionary:
-   
-	 conf = {
-		"name": "module_name", # Module's name (should be same as file name)
-		"version": "1.0", # Module version
-		"shortdesc": "none", # Short description
-		"github": "none", # Author's github
-		"author": "none", # Author
-		"email": "none", # Email
-		"initdate": "none", # Initial date
-		"lastmod": "none", # Last modification
-		"apisupport": False, # Api support
-	 }
-
+```python
+ conf = {
+	"name": "module_name", # Module's name (should be same as file name)
+	"version": "1.0", # Module version
+	"shortdesc": "none", # Short description
+	"github": "none", # Author's github
+	"author": "none", # Author
+	"email": "none", # Email
+	"initdate": "none", # Initial date
+	"lastmod": "none", # Last modification
+	"apisupport": False, # Api support
+ }
+```
 And set up variables aka options:
-
-	# List of the variables
-	variables = OrderedDict((
-		("option1", ["none1", "description1"]),
-		("option2", ["none2", "description2"]),
-	))
-
+```python
+# List of the variables
+variables = OrderedDict((
+	("option1", ["none1", "description1"]),
+	("option2", ["none2", "description2"]),
+))
+```
 Then you're ready to start writing your module.
 
 **Note** don't use **print()** to print some messages. Use Hakku's built in function to do that. More info at [module documentation](https://github.com/4shadoww/hakkuframework/wiki/Module-documentation#messages).
