@@ -1,6 +1,6 @@
 On this page will be documentation about Hakku framework features what can be used on your modules.
 
-# Basic commands
+## Basic commands
 
 Here is few commands that can be useful when you are developing your module.
 ***
