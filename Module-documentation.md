@@ -4,37 +4,37 @@ On this page will be documentation about Hakku framework features what can be us
 
 Here is few commands that can be useful when you are developing your module.
 ***
-##### new module
+#### new module
 This command creates new module
 
 usage:
 
 When you do not have any modules loaded write "new module (module's name)"
 ***
-##### reload
+#### reload
 This command reloads your module so you do not have to restart whole framework.
 
 usage:
 
 When you do have loaded your module you can just write "reload" and hit enter, but when you do not have any modules loaded write "reload (module's name)".
 ***
-##### check module
+#### check module
 Checks does basic variables and functions exist on your module.
 
 usage:
 
 When you do not have any modules loaded write "check module (module's name)"
 ***
-##### redb
+#### redb
 Add module to database.
 
 usage:
 When module is loaded run command "redb"
 ***
 
-#### Hakku Framework features
+### Hakku Framework features
 
-##### Messages
+#### Messages
 In Hakku Framework you shouldn't use **print()** to print messages like "starting attack", "error: file not found", "please wait...", etc. For **uniform** interface you should use Hakku's built in functions to do that. These functions are import by default when you create new module.
 
 List of functions:
@@ -55,7 +55,7 @@ And if you don't remember how optional arguments works in python here is little 
 
 ***
 
-##### Text colors
+#### Text colors
 You can print texts with colors. 
 
 You do have to import colors module like this:
@@ -95,7 +95,7 @@ Here is list of colors:
 
 If some color is not listed in the colors module what you need. Feel free to add it.
 ***
-##### Custom commands
+#### Custom commands
 
 When you create new module it will have this variable:
 
@@ -112,14 +112,14 @@ Your custom command function should always have this variable for arguments:
 If you don't have it then error will be raised. And if its name is not "args" then it will not pass test.
 ***
 
-##### Hello message
+#### Hello message
 If you want to print some message when module loads you can do it using "message" variable.
 
 Just add this variable:
 
 	message = "hello world"
 ***
-##### Needroot warning
+#### Needroot warning
 
 If your module needs root permissions then you should add this variable:
 
@@ -127,7 +127,7 @@ If your module needs root permissions then you should add this variable:
 
 Then if Hakku doesn't have root permissions user will be alerted.
 ***
-##### Set variable automatically function
+#### Set variable automatically function
 Hakku does have core module called "setvar" at core folder, and setvar module does have function that changes module's variables.
 That function is called "setvar".
 setvar module is not imported by default so you have to do it:
@@ -138,7 +138,7 @@ And here is example how you must call this function:
 
 	setvar('variable', 'value', variables)
 ***
-##### get path
+#### get path
 
 This is very important module. Every time when you mess with Hakku Framework's path then you should use this module.
 You do have to import this:
@@ -163,7 +163,7 @@ Example usage:
 	from core import getpath	
 
 	print(getpath.tools())
-***
+
 external tools to "core/tools"
 
 python libraries to "core/lib"
@@ -175,12 +175,12 @@ databases to "core/db"
 temporary files to "core/tmp"
 
 ***
-##### Modules database
+#### Modules database
 When your module is ready then you should add it to "core/module_database.xml" like this to right category
 Hakku does have **redb** command that makes it automatically.
 And when you run command "show modules" then you should see your module in the list.
 ***
-##### init function
+#### init function
 init function will be executed if it exist.
 So init function can be used to initialize module.
 
