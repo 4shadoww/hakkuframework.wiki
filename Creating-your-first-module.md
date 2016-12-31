@@ -113,7 +113,7 @@ And set up variables aka options:
 
 Then you're ready to start writing your module.
 
-**Note** don't use **print()** to print some messages. Use Hakku's built in function to do that. More info at [module documentation](https://github.com/4shadoww/hakkuproject/wiki/Module-documentation).
+**Note** don't use **print()** to print some messages. Use Hakku's built in function to do that. More info at [module documentation](https://github.com/4shadoww/hakkuframework/wiki/Module-documentation#messages).
 
 **Tips:**
 * **reload** command can be used to reimport module so you don't have restart whole framework every time when you make change to code.
