@@ -23,4 +23,4 @@ You can do it simply by adding -s argument and scripts name like this:
 ./hakku -s test
 ```
 
-All scripts should be located to "core/scripts", and all scripts should have ".hfs" extension.
+All scripts should be located in "core/scripts", with ".hfs" extension.
