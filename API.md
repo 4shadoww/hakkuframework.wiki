@@ -34,7 +34,8 @@ When module faces error it will return ModuleError object.
 
 Example code to check did module face error:
 ```python
-answer = hakku.runModule()
+answer = hakku.runModule() # Run module
+
 if hakku.ModuleError: # Check did module face error
 	print (answer.error) # Print error code
 ```
