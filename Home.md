@@ -15,6 +15,8 @@ If you don't have this script anymore etc. then you can do it manually by removi
 Here is command to uninstall it manually: **sudo rm -rf /usr/share/hakkuframework/; sudo rm /usr/bin/hakku**
 
 ### Updating
+Updating feature doesn't work on 3.0-alpha, fixed on 3.1-alpha.
+
 **WARNING:** use updating feature carefully if you have made any changes to source code because **every** file will be **overwrited**!
 
 Updating Hakku can be done simply by running command "update".
