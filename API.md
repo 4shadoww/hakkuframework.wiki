@@ -29,7 +29,24 @@ Here is list exceptions that API will raise if something goes wrong.
 * **ApiNotSupported** (will be raised when you load module that doesn't support API)
 
 #### Modules
-Module returns some kind of information. When it faces error it will return string that includes "[err]" in it.
+##### Errors
+When module faces error it will return ModuleError object.
+
+Example code to check did module face error:
+```python
+from hakku import api
+hakku = api.Hakkuapi(False)
+hakku.loadModule("test")
+answer = hakku.runModule()
+if hakku.ModuleError: # Check did module face error
+	print (answer.error) # Print error code
+```
+
+Here is example how to return error from module:
+
+```python
+return ModuleError("error")
+```
+
+##### Successes
 Successes doesn't have any rules yet what they will return.
-
-
