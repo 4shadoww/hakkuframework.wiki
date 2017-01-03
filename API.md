@@ -47,4 +47,4 @@ return ModuleError("error")
 ```
 
 ##### Successes
-Successes doesn't have any rules yet what they will return.
+Successes doesn't have any rules yet.
