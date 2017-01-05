@@ -116,7 +116,7 @@ variables = OrderedDict((
 ```
 Then you're ready to start writing your module.
 
-**Note** don't use **print()** to print some messages. Use Hakku's built in function to do that. More info at [module documentation](../Module-documentation#messages).
+**Note** don't use **print()** to print some messages. Use Hakku's built in function to do that. More info at [module documentation](https://github.com/4shadoww/hakkuframework/wiki/Module-documentation#messages).
 
 **Tips:**
 * **reload** command can be used to reimport module so you don't have restart whole framework every time when you make change to code.
@@ -125,4 +125,4 @@ Then you're ready to start writing your module.
 
 * File paths should **always** be absolute, or if you want to use relative path then you should use absolute paths to create it.
 
-Next you should look at [module documentation](../Module-documentation).
+Next you should look at [module documentation](https://github.com/4shadoww/hakkuframework/wiki/Module-documentation).
